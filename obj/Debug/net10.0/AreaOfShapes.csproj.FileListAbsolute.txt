@@ -1,0 +1,14 @@
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.AssemblyInfoInputs.cache
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.AssemblyInfo.cs
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.csproj.CoreCompileInputs.cache
+/Users/jakeo/Documents/AreaOfShapes/bin/Debug/net10.0/AreaOfShapes
+/Users/jakeo/Documents/AreaOfShapes/bin/Debug/net10.0/AreaOfShapes.deps.json
+/Users/jakeo/Documents/AreaOfShapes/bin/Debug/net10.0/AreaOfShapes.runtimeconfig.json
+/Users/jakeo/Documents/AreaOfShapes/bin/Debug/net10.0/AreaOfShapes.dll
+/Users/jakeo/Documents/AreaOfShapes/bin/Debug/net10.0/AreaOfShapes.pdb
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.dll
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/refint/AreaOfShapes.dll
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.pdb
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/AreaOfShapes.genruntimeconfig.cache
+/Users/jakeo/Documents/AreaOfShapes/obj/Debug/net10.0/ref/AreaOfShapes.dll
